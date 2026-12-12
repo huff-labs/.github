@@ -20,4 +20,4 @@ Huff builds lightweight AI models for everyday tasks like autocomplete, quick sc
 
 Huff models are intentionally small and focused. They aren't frontier models and aren't meant for autonomous agents or heavy multi-file refactoring. They're everyday tools meant to stay fast and out of your way.
 
-[huff-labs.github.io](https://huff-labs.github.io) · [Repositories](https://github.com/huff-labs/huff)
+[huff-labs.github.io](https://huff-labs.github.io) · [Repositories](https://github.com/orgs/huff-labs/repositories)
