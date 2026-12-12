@@ -1,4 +1,4 @@
-## Huff
+# Huff
 
 Huff builds lightweight AI models for everyday tasks like autocomplete, quick scripts, and concise Q&A. They are built to run smoothly on modest laptops without eating your RAM or storage.
 
